@@ -1,0 +1,8 @@
+
+diff --git a/a.py b/a.py
++if True:
++    pass
++for i in range(len(arr)):
++    print(arr[i])
++eval("2+2")
++# TODO fix logic
